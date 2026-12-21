@@ -1,6 +1,6 @@
 # Snowflake-Keychains & Ornaments
 
-A pair of custom, intricate 3D-printed snowflake charms featuring a print-in-place/linked dark green chain and ring. Designed to work as festive holiday tree ornaments, bag charms, or winter keychains.
+A pair of custom, 3D-printed snowflake charms. Designed to work as festive holiday tree ornaments, bag charms, or winter keychains.
 
 <img width="1200" height="1600" alt="WhatsApp Image 2026-12-21 at 4 28 57 PM (2)" src="https://github.com/user-attachments/assets/f07fc8e4-8f4e-4068-94b3-a93e86b44e31" />
 
