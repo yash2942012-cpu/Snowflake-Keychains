@@ -32,4 +32,3 @@ Both snowflakes are sized accordingly to fit in the palm of a hand, making them 
 <img width="1600" height="1200" alt="WhatsApp Image 2026-12-21 at 4 28 57 PM" src="https://github.com/user-attachments/assets/b687f58c-00cb-42b6-871d-009d3e0adf72" />
 <img width="1600" height="1200" alt="WhatsApp Image 2026-12-21 at 4 28 57 PM (1)" src="https://github.com/user-attachments/assets/5699f2af-cfd2-4a5b-b5b6-26bf38a9ec78" />
 
-**More in the Images directory**
